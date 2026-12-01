@@ -1,6 +1,6 @@
 # Mini-Courier Planner
 **Course:** Design & Analysis of Algorithms (ETCCDA302) - Capstone Assignment
-**Name / Roll No.:** PALKIN JAIN / 2501410045 **Faculty:**  mr.GISuman Vishwanil 
+**Name / Roll No.:** PALKIN JAIN / 2501410045 **Faculty:**  mr.Suman Vishwanil 
 
 Given a list of parcels and a road network, the program (1) sorts parcels by urgency,
 (2) chooses the most valuable set that fits in the vehicle, (3) finds shortest roads
